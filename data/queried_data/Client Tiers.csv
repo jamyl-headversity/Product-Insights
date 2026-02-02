@@ -1,0 +1,389 @@
+company,company_id,company_status,company_size,employee_tier,tier_descriptor
+Immigrant Services Calgary,8,Active,110,2. Mid-Market,101-800
+SAIT,26,Expired,5,1. Small Business,1-100
+Skills Canada Alberta (Secondary),30,Expired,450,2. Mid-Market,101-800
+"Concord Hospitality Enterprises Company, LLC",36,Expired,1124,3. Enterprise,801+
+Skills Canada Alberta (Post-Secondary),55,Expired,165,2. Mid-Market,101-800
+Alberta Central,61,Active,249,2. Mid-Market,101-800
+Western University,64,Expired,4,1. Small Business,1-100
+CHMA Calgary,79,Active,0,,
+Chartered Professionals in Human Resources (CPHR),80,Expired,500,2. Mid-Market,101-800
+BC Hydro,90,Expired,6,1. Small Business,1-100
+Integra Connects,98,Expired,20,1. Small Business,1-100
+Bethany Care,100,Active,2140,3. Enterprise,801+
+Craven Sports,103,Expired,30,1. Small Business,1-100
+AltaGas,105,Expired,250,2. Mid-Market,101-800
+Capital Region Housing,106,Expired,120,2. Mid-Market,101-800
+Dress for Success Toronto,110,Expired,120,2. Mid-Market,101-800
+Kneaded Care Inc.,117,Expired,16,1. Small Business,1-100
+Township of The Archipelago,122,Inactive,52,1. Small Business,1-100
+Altalink Spouses,125,Expired,120,2. Mid-Market,101-800
+Hexion,130,Expired,101,2. Mid-Market,101-800
+Getty Images Canada PIP,134,Expired,130,2. Mid-Market,101-800
+University of Calgary Study Investigators,148,Expired,65,1. Small Business,1-100
+AdaptiveYYC,151,Inactive,3533,3. Enterprise,801+
+Wealth Enhancement Group,156,Expired,50,1. Small Business,1-100
+Calgary Foothills Soccer Club,157,Expired,600,2. Mid-Market,101-800
+Rocky Mountain Aircraft Family,166,Expired,72,1. Small Business,1-100
+Fairfield Watson,169,Expired,21,1. Small Business,1-100
+First Onsite,172,Expired,2200,3. Enterprise,801+
+Family Transition Place,175,Inactive,65,1. Small Business,1-100
+Moodys Private Client LLP,178,Expired,70,1. Small Business,1-100
+Olds College Students,181,Expired,1350,3. Enterprise,801+
+CDIC,192,Active,500,2. Mid-Market,101-800
+Velvet Energy,194,Inactive,90,1. Small Business,1-100
+Metro Community Housing Association,199,Expired,55,1. Small Business,1-100
+SaskPower,203,Active,4000,3. Enterprise,801+
+LLSC,204,Expired,73,1. Small Business,1-100
+Deer Park,209,Expired,1384,3. Enterprise,801+
+Yukon University,221,Expired,450,2. Mid-Market,101-800
+Litco Law,224,Expired,180,2. Mid-Market,101-800
+Boise Cascade,228,Inactive,900,3. Enterprise,801+
+Investor Demo,230,Expired,10,1. Small Business,1-100
+CHSSN,246,Expired,5000,3. Enterprise,801+
+Satterfield & Pontikes Construction,249,Expired,400,2. Mid-Market,101-800
+TELUS,254,Expired,1035,3. Enterprise,801+
+Martin Henry,263,Expired,40,1. Small Business,1-100
+Shell Polymers (consolidated),264,Expired,651,2. Mid-Market,101-800
+LNG Canada,288,Expired,350,2. Mid-Market,101-800
+Silverberg Group,290,Inactive,20,1. Small Business,1-100
+SAIT MHFT,305,Active,1000,3. Enterprise,801+
+Bloom Benefits Group,325,Expired,10,1. Small Business,1-100
+Skate Canada,332,Active,2500,3. Enterprise,801+
+Osler,337,Inactive,200,2. Mid-Market,101-800
+Toronto French School,339,Active,515,2. Mid-Market,101-800
+Consulting House NB,346,Inactive,10,1. Small Business,1-100
+Wings of Power,384,Inactive,22,1. Small Business,1-100
+Stratus Electrical,405,Inactive,1000,3. Enterprise,801+
+Building Trades Alberta,407,Expired,1000,3. Enterprise,801+
+Nurse Next Door ,412,Active,12,1. Small Business,1-100
+Gymnastics Canada,416,Active,800,2. Mid-Market,101-800
+Reuter Benefits,417,Active,15,1. Small Business,1-100
+PACE ,418,Active,36,1. Small Business,1-100
+Onward Homes ,423,Inactive,62,1. Small Business,1-100
+Music Play,427,Active,40,1. Small Business,1-100
+Pelee Island Winery,430,Inactive,60,1. Small Business,1-100
+Lethbridge Polytechnic - Students,442,Active,159,2. Mid-Market,101-800
+R. Rainforth & Sons Ltd.,444,Expired,3,1. Small Business,1-100
+Antler Hill Welding Services Ltd.,446,Expired,15,1. Small Business,1-100
+Glenlyon Norfolk School,466,Active,180,2. Mid-Market,101-800
+Safe Care BC,474,Expired,200,2. Mid-Market,101-800
+Oakwood School,477,Inactive,292,2. Mid-Market,101-800
+Red Deer Polytechnic,495,Active,1000,3. Enterprise,801+
+Spec Furniture,503,Active,75,1. Small Business,1-100
+Island Health,504,Active,31566,3. Enterprise,801+
+Ontario University Athletics,513,Active,8,1. Small Business,1-100
+BC Construction Safety Alliance,517,Inactive,1,1. Small Business,1-100
+Transdev,523,Active,61,1. Small Business,1-100
+Calgary Academy,527,Active,26,1. Small Business,1-100
+Jayman Built,561,Active,44,1. Small Business,1-100
+McAsphalt Industries Limited,565,Active,85,1. Small Business,1-100
+Vaccine and Infectious Disease Organization,570,Active,200,2. Mid-Market,101-800
+Aspen Property Management LP,574,Active,140,2. Mid-Market,101-800
+Rosedale Golf Club,585,Active,59,1. Small Business,1-100
+Shawnigan Lake School,587,Active,275,2. Mid-Market,101-800
+Flex Sports,594,Active,20,1. Small Business,1-100
+First Nations Housing Professionals Association,596,Active,30,1. Small Business,1-100
+Rugby Canada WOMEN,11,Expired,25,1. Small Business,1-100
+Canadian Sport Institute Pacific,12,Expired,20,1. Small Business,1-100
+USA Hockey,17,Inactive,50,1. Small Business,1-100
+Westcor Construction Ltd.,21,Expired,13,1. Small Business,1-100
+TEC Canada,34,Inactive,163,2. Mid-Market,101-800
+SAIT (staff and students),48,Active,5000,3. Enterprise,801+
+Platform Calgary,49,Expired,85,1. Small Business,1-100
+EcoJustice,70,Expired,85,1. Small Business,1-100
+Superior Tank Lines,84,Expired,5,1. Small Business,1-100
+ENMAX (Maine),88,Inactive,400,2. Mid-Market,101-800
+Alberta Health Services,91,Expired,3,1. Small Business,1-100
+Sklar Wilton (spouses),102,Expired,40,1. Small Business,1-100
+AltaLink,109,Expired,120,2. Mid-Market,101-800
+Carbert Waite LLP,112,Expired,50,1. Small Business,1-100
+De Beers,120,Expired,33,1. Small Business,1-100
+Adlib for Spouses,141,Expired,64,1. Small Business,1-100
+University of Calgary Study Control Group,152,Expired,55,1. Small Business,1-100
+Fuelled,160,Expired,15,1. Small Business,1-100
+Grasslands Public Schools,161,Expired,550,2. Mid-Market,101-800
+Fairfield Watson Family,170,Expired,21,1. Small Business,1-100
+Righteous Gelato,185,Expired,50,1. Small Business,1-100
+Firma,188,Inactive,200,2. Mid-Market,101-800
+AFSC,193,Expired,600,2. Mid-Market,101-800
+AdaptiveWEC,206,Inactive,120,2. Mid-Market,101-800
+City of Saskatoon,215,Inactive,4400,3. Enterprise,801+
+College of the North Atlantic [students],219,Expired,5000,3. Enterprise,801+
+BP,226,Expired,100,1. Small Business,1-100
+Graham - Staff,238,Inactive,1000,3. Enterprise,801+
+Graham - All Codes,240,Expired,19000,3. Enterprise,801+
+Keller PIP,257,Inactive,60,1. Small Business,1-100
+Mattr,259,Active,1813,3. Enterprise,801+
+BC Wildfire,262,Expired,71,1. Small Business,1-100
+TELUS Spark Science Centre,268,Active,60,1. Small Business,1-100
+Lane Quinn,273,Inactive,25,1. Small Business,1-100
+Empora Title,281,Expired,51,1. Small Business,1-100
+PBR Enterprises,283,Expired,11,1. Small Business,1-100
+Conoco Phillips,285,Inactive,100,1. Small Business,1-100
+Apache,294,Active,651,2. Mid-Market,101-800
+Idaho Forestry Group,304,Inactive,250,2. Mid-Market,101-800
+Arctic Canadian Diamond Company,307,Active,794,2. Mid-Market,101-800
+HSBC Prairies,309,Inactive,1000,3. Enterprise,801+
+Global Fusion Coating Inc.,316,Inactive,50,1. Small Business,1-100
+Benefits Alliance,319,Inactive,6,1. Small Business,1-100
+Calgary Rangers Soccer Club,329,Inactive,9,1. Small Business,1-100
+Wainbee ,338,Active,200,2. Mid-Market,101-800
+Propak,340,Inactive,1244,3. Enterprise,801+
+Consulting House,345,Inactive,20,1. Small Business,1-100
+Calgary Gymnastics Centre,358,Active,100,1. Small Business,1-100
+Lethbridge Chamber of Commerce,364,Expired,150,2. Mid-Market,101-800
+Parachute For Pets ,366,Inactive,15,1. Small Business,1-100
+Oxford House Foundation of Canada,371,Active,17,1. Small Business,1-100
+Soccer Canada,375,Inactive,450,2. Mid-Market,101-800
+Corix(CA) De Services Limited Partnership,393,Active,75,1. Small Business,1-100
+GCL Diesel,408,Active,73,1. Small Business,1-100
+CRDSC - SDRCC,411,Active,250,2. Mid-Market,101-800
+Altec Intergrated Solutions Ltd.,413,Active,36,1. Small Business,1-100
+Stronach International Inc,415,Active,50,1. Small Business,1-100
+Tri-ad International Freight Forwarders Ltd.,421,Active,26,1. Small Business,1-100
+Victoria Symphony ,422,Active,40,1. Small Business,1-100
+College of Alberta Dental Assistants,429,Active,50,1. Small Business,1-100
+Coast Mental Health,434,Active,437,2. Mid-Market,101-800
+Mancal Corporation,435,Active,154,2. Mid-Market,101-800
+Next Architecture ,438,Active,25,1. Small Business,1-100
+City of Salem,439,Active,1623,3. Enterprise,801+
+Proverus LLP,450,Inactive,19,1. Small Business,1-100
+Aptum,478,Inactive,150,2. Mid-Market,101-800
+Groupe CH,479,Active,550,2. Mid-Market,101-800
+District Municipality of Muskoka,482,Active,817,3. Enterprise,801+
+Love for Lewiston Foundation,493,Active,127,2. Mid-Market,101-800
+725072 Ontario Inc o/a Tommy's Motors,497,Expired,6,1. Small Business,1-100
+Moriyama Wolsey LLP,498,Active,12,1. Small Business,1-100
+TELUS,499,Active,552,2. Mid-Market,101-800
+The Pounds Project,502,Active,12,1. Small Business,1-100
+Northwestern Polytechnic,509,Active,2000,3. Enterprise,801+
+Town of Morinville,510,Active,208,2. Mid-Market,101-800
+Royal Lake of the Woods Yacht Club,518,Inactive,50,1. Small Business,1-100
+Elexicon Energy,519,Active,272,2. Mid-Market,101-800
+Prostate Cancer Canada,524,Active,200,2. Mid-Market,101-800
+Hawkeye Industries,526,Active,50,1. Small Business,1-100
+The Lung Health Clinic,531,Inactive,8,1. Small Business,1-100
+Triton Verify,532,Active,132,2. Mid-Market,101-800
+The Alex,540,Active,110,2. Mid-Market,101-800
+Brazeau County,544,Active,150,2. Mid-Market,101-800
+Wila Dildilsdi’m,545,Active,16,1. Small Business,1-100
+Coast Mountain Hydro Services,549,Active,36,1. Small Business,1-100
+Canadian Natural,552,Active,1395,3. Enterprise,801+
+Meadowridge School,558,Active,125,2. Mid-Market,101-800
+Trico Homes,571,Active,174,2. Mid-Market,101-800
+South Country Coop Ltd,577,Active,384,2. Mid-Market,101-800
+Brookfield Seton,578,Active,15,1. Small Business,1-100
+Information Services Corporation (ISC),580,Active,100,1. Small Business,1-100
+Northern Village of Air Ronge,584,Active,11,1. Small Business,1-100
+Valhalla Refrigeration Ltd.,590,Inactive,7,1. Small Business,1-100
+Summit Nanotech,593,Active,96,1. Small Business,1-100
+Trez Capital,599,Active,175,2. Mid-Market,101-800
+North Bay Police,610,Active,186,2. Mid-Market,101-800
+Globotech Inc,613,Active,51,1. Small Business,1-100
+Silvertip Resort,617,Active,12,1. Small Business,1-100
+International Ice Hockey Federation (IIHF),628,Inactive,3,1. Small Business,1-100
+inactive - OMERS Oxford,207,Expired,3311,3. Enterprise,801+
+inactive - Rise CPA,208,Expired,60,1. Small Business,1-100
+MacKay CEO Forums,7,Inactive,321,2. Mid-Market,101-800
+Shell Corporation,18,Inactive,45,1. Small Business,1-100
+University of Calgary - Academic Leadership,19,Inactive,20,1. Small Business,1-100
+Towers Watson Canada Inc.,22,Inactive,263,2. Mid-Market,101-800
+Macklin School,24,Inactive,50,1. Small Business,1-100
+ATB Financial,29,Active,6000,3. Enterprise,801+
+Alberta Innovates,44,Active,500,2. Mid-Market,101-800
+Bo's Bar & Grill,46,Expired,100,1. Small Business,1-100
+Canadian Olympic Committee,59,Expired,17,1. Small Business,1-100
+ENMAX,73,Active,1000,3. Enterprise,801+
+Addella,82,Expired,40,1. Small Business,1-100
+RBC Insurance - Robert Allen,85,Expired,4,1. Small Business,1-100
+Creative Destruction Lab,86,Expired,6,1. Small Business,1-100
+Shell Scotford,89,Expired,1200,3. Enterprise,801+
+Wodify Technologies,93,Expired,50,1. Small Business,1-100
+Calgary Economic Development,95,Active,100,1. Small Business,1-100
+Yukon Energy Corp.,97,Expired,20,1. Small Business,1-100
+Sklar Wilton & Associates,101,Expired,50,1. Small Business,1-100
+Almita Piling (Field Workers),116,Expired,42,1. Small Business,1-100
+High Street Insurance,132,Expired,21,1. Small Business,1-100
+LNG Canada (fluor),135,Expired,3300,3. Enterprise,801+
+Curve Distribution,138,Expired,140,2. Mid-Market,101-800
+Adlib,139,Expired,64,1. Small Business,1-100
+Edmonton Community Foundation,147,Expired,30,1. Small Business,1-100
+Field Safe Solutions,150,Expired,100,1. Small Business,1-100
+Waypoints Community Services Association,165,Expired,70,1. Small Business,1-100
+AIMS Community College,171,Expired,500,2. Mid-Market,101-800
+Moodys Private Client LLP - Contractors,177,Expired,40,1. Small Business,1-100
+First Group America,182,Expired,59000,3. Enterprise,801+
+University of Calgary IMRP,187,Expired,150,2. Mid-Market,101-800
+Shell Finance Downstream,200,Expired,55,1. Small Business,1-100
+Calgary Drop-In Centre,202,Expired,440,2. Mid-Market,101-800
+LLSC Family,205,Expired,73,1. Small Business,1-100
+Alberta Blue Cross: Youth campaign,218,Expired,2000,3. Enterprise,801+
+Shell Finance Global Downstream,223,Expired,1000,3. Enterprise,801+
+MegaSys Employees,231,Expired,33,1. Small Business,1-100
+Concentra Bank,253,Expired,12,1. Small Business,1-100
+LB Demo Company,274,Inactive,5,1. Small Business,1-100
+tbk Creative,276,Expired,40,1. Small Business,1-100
+County of Lambton,277,Active,1352,3. Enterprise,801+
+goeasy,295,Expired,2681,3. Enterprise,801+
+Revera,298,Inactive,300,2. Mid-Market,101-800
+Denver Broncos,300,Inactive,2000,3. Enterprise,801+
+AIMCO,313,Expired,1300,3. Enterprise,801+
+Saskatoon Police Service,314,Expired,150,2. Mid-Market,101-800
+Murphys Law,322,Inactive,15,1. Small Business,1-100
+Bass Installation,323,Active,150,2. Mid-Market,101-800
+Green Benefits,327,Inactive,900,3. Enterprise,801+
+PCL Construction,328,Active,275,2. Mid-Market,101-800
+SaskWater,334,Active,140,2. Mid-Market,101-800
+Bell and Howell,357,Inactive,77,1. Small Business,1-100
+CPE Systems,370,Inactive,20,1. Small Business,1-100
+OK Tire Etobicoke,386,Inactive,100,1. Small Business,1-100
+TradeUp,388,Active,244,2. Mid-Market,101-800
+Kepler Space,392,Active,232,2. Mid-Market,101-800
+ATB Small Business Experience,397,Expired,50,1. Small Business,1-100
+United Active Living,400,Expired,100,1. Small Business,1-100
+Brenda Strafford Foundation,401,Active,1512,3. Enterprise,801+
+Middlesex-London Paramedic Service ,406,Active,588,2. Mid-Market,101-800
+TecAlliance,414,Active,28,1. Small Business,1-100
+St. Mary's University ,419,Active,201,2. Mid-Market,101-800
+STARS,424,Active,190,2. Mid-Market,101-800
+Cowichan Valley Regional District ,432,Active,500,2. Mid-Market,101-800
+Jenkins Marzban Logan,443,Active,25,1. Small Business,1-100
+"Salomons Commercial, through its partners 1730521 AB Ltd. & FCFL Holdings Ltd.",462,Expired,5,1. Small Business,1-100
+WHL,465,Inactive,200,2. Mid-Market,101-800
+Alberta Elevating Devices and Amusement Rides Safety,467,Active,35,1. Small Business,1-100
+UPSTREAM - The Breakfast Club,468,Active,30,1. Small Business,1-100
+Prince Albert Police,476,Active,139,2. Mid-Market,101-800
+Respect in Sport Plus Canadian Pilot,485,Inactive,500,2. Mid-Market,101-800
+ Queensway Carleton Hospital,506,Expired,168,2. Mid-Market,101-800
+Kids Included (GRIT),508,Active,140,2. Mid-Market,101-800
+Flying Dust First Nation,514,Inactive,50,1. Small Business,1-100
+AltaSteel ,520,Active,340,2. Mid-Market,101-800
+Saskatchewan Crop Insurance Corporation (SCIC),530,Active,483,2. Mid-Market,101-800
+The Glencoe Club,533,Active,950,3. Enterprise,801+
+Vestacon,537,Active,91,1. Small Business,1-100
+Alberta Theatre Projects,538,Active,18,1. Small Business,1-100
+Stratford Hall IB World School,541,Active,110,2. Mid-Market,101-800
+Johnson Shaw Inc.,542,Inactive,10,1. Small Business,1-100
+College of Physiotherapists of Alberta,550,Inactive,15,1. Small Business,1-100
+Urban Academy,562,Active,85,1. Small Business,1-100
+McMichael Canadian Art Collection,564,Active,60,1. Small Business,1-100
+St. Margaret's,576,Active,166,2. Mid-Market,101-800
+"McMan Youth, Family and Community Services Associated",581,Active,250,2. Mid-Market,101-800
+Finning International Inc. ,582,Active,53,1. Small Business,1-100
+Town of Canmore,583,Active,375,2. Mid-Market,101-800
+Davidson & Company,588,Active,193,2. Mid-Market,101-800
+Calgary Heritage Housing,592,Active,29,1. Small Business,1-100
+Brown Bagging for Calgary's Kids,598,Active,35,1. Small Business,1-100
+Harvard Developments Inc.,604,Active,500,2. Mid-Market,101-800
+Parkland Bingo Association,607,Active,17,1. Small Business,1-100
+Associated Environmental Consultants Inc.,611,Active,75,1. Small Business,1-100
+Benson Concussion Institute,614,Active,18,1. Small Business,1-100
+Horse Racing Alberta,622,Active,114,2. Mid-Market,101-800
+The Hearing Loss Clinic,623,Active,50,1. Small Business,1-100
+Hope Church,632,Active,16,1. Small Business,1-100
+Headversity 3.0 Customer Beta,609,Active,100,1. Small Business,1-100
+Southeast Alberta Chamber of Commerce,626,Active,1,1. Small Business,1-100
+Canadian Institute for Health Information,605,Active,969,3. Enterprise,801+
+Professional Excavators & Construction Inc.,606,Active,35,1. Small Business,1-100
+MacroMind Media Inc.,612,Active,47,1. Small Business,1-100
+Test Questions Company,620,Active,0,,
+Inactive - NorQuest College,511,Expired,300,2. Mid-Market,101-800
+inactive - Cenovus,261,Expired,200,2. Mid-Market,101-800
+Scioto Smiles,399,Active,30,1. Small Business,1-100
+OECM,637,Active,0,,
+USHL,5,Active,1500,3. Enterprise,801+
+Rugby Canada MEN,10,Expired,26,1. Small Business,1-100
+Parkland Fuel Corporation,16,Inactive,80,1. Small Business,1-100
+USA Hockey Inc.,23,Inactive,60,1. Small Business,1-100
+FortisBC Energy Inc.,25,Inactive,145,2. Mid-Market,101-800
+"Benevity, Inc.",33,Expired,4,1. Small Business,1-100
+Royal Bank of Canada,60,Expired,10,1. Small Business,1-100
+RS Energy Group,62,Expired,3,1. Small Business,1-100
+PBA Land & Development,63,Active,34,1. Small Business,1-100
+Trimac (TRINET),66,Expired,2000,3. Enterprise,801+
+NHL,72,Expired,9,1. Small Business,1-100
+Surerus Murphy Joint Venture,81,Active,2000,3. Enterprise,801+
+Bow Valley College,87,Active,1200,3. Enterprise,801+
+Clinic Accelerator (contractors and small clinics),107,Expired,2,1. Small Business,1-100
+Almita Piling,113,Expired,70,1. Small Business,1-100
+Almita Piling (Manufacturing),115,Expired,42,1. Small Business,1-100
+Adlib Leadership,123,Expired,30,1. Small Business,1-100
+Almita Piling Spouses,133,Expired,145,2. Mid-Market,101-800
+Grasslands Public Schools Family,158,Expired,550,2. Mid-Market,101-800
+Alberta Health Services,159,Active,100000,3. Enterprise,801+
+Calgary Foundation,162,Active,75,1. Small Business,1-100
+Rocky Mountain Aircraft,163,Expired,65,1. Small Business,1-100
+Carpenter Funds,167,Expired,40000,3. Enterprise,801+
+Avanti,168,Expired,102,2. Mid-Market,101-800
+Olds College,174,Expired,330,2. Mid-Market,101-800
+JB Food Services/McDonalds,180,Inactive,290,2. Mid-Market,101-800
+Aims Community College Family,190,Expired,500,2. Mid-Market,101-800
+Canadian Light Source,191,Active,275,2. Mid-Market,101-800
+Action Group,196,Expired,500,2. Mid-Market,101-800
+Steel River Group,197,Active,600,2. Mid-Market,101-800
+College of the North Atlantic [employees],210,Expired,1186,3. Enterprise,801+
+Yukon University Students,229,Inactive,900,3. Enterprise,801+
+BioTalent Canada,234,Expired,25,1. Small Business,1-100
+Business Council of Alberta - Employees,235,Inactive,12,1. Small Business,1-100
+London Drugs,255,Active,6060,3. Enterprise,801+
+Guy Fuels & Propane Inc.,265,Active,12,1. Small Business,1-100
+Wyth Financial,266,Inactive,50,1. Small Business,1-100
+Connect First Credit Union,267,Active,700,2. Mid-Market,101-800
+Canada Post,269,Expired,600,2. Mid-Market,101-800
+Winnipeg Police Services,278,Inactive,350,2. Mid-Market,101-800
+Detroit Pistons,280,Active,200,2. Mid-Market,101-800
+Skyway,292,Active,200,2. Mid-Market,101-800
+University of Calgary,296,Expired,5829,3. Enterprise,801+
+Panorama Mountain Resort,297,Active,411,2. Mid-Market,101-800
+Amico,299,Expired,1725,3. Enterprise,801+
+Orpyx,306,Inactive,60,1. Small Business,1-100
+Circle 5,308,Active,0,,
+Shell Contract and Procurement,310,Expired,1000,3. Enterprise,801+
+Alternative Residences Alternatives,330,Active,110,2. Mid-Market,101-800
+TELUS Health,336,Active,44,1. Small Business,1-100
+Highroads Medical Clinics,349,Active,100,1. Small Business,1-100
+Assisted Living and Social Services - GOA Pilot,374,Active,2944,3. Enterprise,801+
+First Nations Information Governance Centre,383,Active,59,1. Small Business,1-100
+Waterloo Wellington Flight Centre,385,Active,10,1. Small Business,1-100
+Bridgewell,390,Active,15,1. Small Business,1-100
+Canada West Mechanical Ltd.,394,Inactive,10,1. Small Business,1-100
+Harper Grey LLP,395,Expired,250,2. Mid-Market,101-800
+AARO,396,Inactive,135,2. Mid-Market,101-800
+Town of High River,402,Active,260,2. Mid-Market,101-800
+Northern Vision Development LP,409,Active,316,2. Mid-Market,101-800
+Afognak Native Corporation,410,Inactive,70,1. Small Business,1-100
+Redcliffe Financial,420,Active,10,1. Small Business,1-100
+Stasis Rehabilitation,428,Active,7,1. Small Business,1-100
+Morgan Construction,433,Expired,18,1. Small Business,1-100
+Water Security Agency,436,Active,320,2. Mid-Market,101-800
+Artenal Motors Limited ,440,Active,11,1. Small Business,1-100
+Yellowhead Koinonia Christian School Society,449,Inactive,12,1. Small Business,1-100
+Rocky Support Services Society,453,Expired,42,1. Small Business,1-100
+SMS Engineering ,475,Active,200,2. Mid-Market,101-800
+IUOE Local 955,487,Active,50,1. Small Business,1-100
+Brain Injury Services Ontario,489,Active,18,1. Small Business,1-100
+High Tide,501,Inactive,15,1. Small Business,1-100
+Top Hat,505,Active,193,2. Mid-Market,101-800
+City of Swift Current,507,Active,50,1. Small Business,1-100
+Lethbridge Polytechnic - Staff,512,Active,375,2. Mid-Market,101-800
+Vaillancourt’s Minit Muffler o/a True Centre Auto Service,521,Active,0,,
+Shur-Gro Farm Services,534,Active,140,2. Mid-Market,101-800
+Medicine Hat College,547,Active,450,2. Mid-Market,101-800
+Indigenous Justice Centre of Alberta,548,Active,9,1. Small Business,1-100
+Leduc County,554,Active,165,2. Mid-Market,101-800
+Classroom Champions,555,Active,33,1. Small Business,1-100
+Andlauer Healthcare Group,575,Active,162,2. Mid-Market,101-800
+Beverage Container Management Board,579,Active,22,1. Small Business,1-100
+Passion Group,586,Inactive,66,1. Small Business,1-100
+Calgary Construction Association,589,Active,5000,3. Enterprise,801+
+St George's School,591,Active,271,2. Mid-Market,101-800
+Colas Canada,595,Active,577,2. Mid-Market,101-800
+Sterling Capital Brokers Main Company,600,Active,399,2. Mid-Market,101-800
+Georgia Main Food Group,616,Active,286,2. Mid-Market,101-800
+Saskatchewan Association of Rural Municipalities - SARM,618,Active,7,1. Small Business,1-100
+Ottawa-Carleton Lifeskills Inc.,629,Active,208,2. Mid-Market,101-800
+RadiCare Ventures,633,Active,12,1. Small Business,1-100
+inactive - MacEwan University,293,Expired,18000,3. Enterprise,801+
+inactive - Saskatchewan Blue Cross,248,Expired,350,2. Mid-Market,101-800
+NAIT (consolidated),289,Active,2880,3. Enterprise,801+

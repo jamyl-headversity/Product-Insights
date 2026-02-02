@@ -1,0 +1,474 @@
+company_id,company,hubspot_company_id,market,company_type,industry,sector,account_type,company_enable_reach,company_enable_team,company_enable_cert,company_enable_sport,company_disable_solo,disable_qual_reminders,adjusted_user_count,is_trial
+5,USHL,2071323215.0,White collar,Private,Sport,Junior Ice Hockey League,Invite Code,1,1,0,0,0,0,930.0,0
+7,MacKay CEO Forums,5661907284.0,White collar,Private,Professional Services,Executive Education,Invite Code,0,0,0,0,0,0,22.0,0
+10,Rugby Canada MEN,32341164154.0,White collar,Not-for-profit,Sport,National Sports Organization,Invite Code,0,0,0,0,0,0,1.0,0
+16,Parkland Fuel Corporation,34350088010.0,Blue collar,Public,Energy,Fuel Distribution,Invite Code,0,0,0,0,0,0,5.0,0
+18,Shell Corporation,31645243435.0,White collar,Public,Energy,Oil & Gas Downstream,Invite Code,0,0,0,0,0,0,4.0,0
+19,University of Calgary - Academic Leadership,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+22,Towers Watson Canada Inc.,6101709639.0,White collar,Public,Professional Services,Consulting,Invite Code,0,0,0,0,0,0,20.0,0
+23,USA Hockey Inc.,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,18.0,0
+24,Macklin School,7983499951.0,Grey collar,Public,Education,K-12,Invite Code,0,0,0,0,0,0,14.0,0
+25,FortisBC Energy Inc.,2583075063.0,Grey collar,Private,Energy,Oil & Gas Midstream,Invite Code,0,0,0,0,0,0,13.0,0
+29,ATB Financial,2071323218.0,White collar,Crown Corporation,Professional Services,Financial Services,Invite Code,1,1,1,0,0,0,2376.0,0
+33,"Benevity, Inc.",2682751972.0,White collar,Private,Technology,Corporate Social Responsibility,Invite Code,0,0,0,0,0,0,1.0,0
+38,Trican Well Service Ltd.,2120021176.0,Blue collar,Public,Energy,Oil & Gas Upstream,Invite Code,0,0,0,0,0,0,,0
+44,Alberta Innovates,3302835985.0,Grey collar,Crown Corporation,Research,Innovation & Technology,Invite Code,1,1,0,0,0,0,214.0,0
+46,Bo's Bar & Grill,31042621564.0,Blue collar,Private,Hospitality and Tourism,Restaurant and Bar,Invite Code,0,0,0,0,0,0,12.0,0
+56,Respect Group Inc.,2259633438.0,White collar,Private,Education,Training & Development,Invite Code,0,0,0,0,0,0,,0
+59,Canadian Olympic Committee,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+60,Royal Bank of Canada,30726994580.0,White collar,Public,Professional Services,Financial Services,Invite Code,0,0,0,0,0,0,,0
+62,RS Energy Group,2815001249.0,White collar,Private,Energy,Energy Research,Invite Code,0,0,0,0,0,0,,0
+63,PBA Land & Development,2071361582.0,White collar,Private,Real Estate,Land Development,Invite Code,1,1,1,0,0,0,29.0,0
+66,Trimac (TRINET),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,1,0,0,0,0,76.0,0
+67,Trimac (SAFETY),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+72,NHL,2071327007.0,White collar,Private,Sport,Professional Ice Hockey,Invite Code,0,0,0,0,0,0,1.0,0
+73,ENMAX,2642027521.0,Grey collar,Crown Corporation,Energy,Power Generation,Invite Code,1,1,1,0,0,0,260.0,0
+81,Surerus Murphy Joint Venture,34273859215.0,Blue collar,Private,Construction,Pipeline Construction,Invite Code,1,0,1,0,0,1,2132.0,0
+82,Addella,3362399775.0,White collar,Private,Technology,Software,Invite Code,0,0,0,0,0,0,,0
+83,Unifor Local 101R,6952376085.0,Blue collar,Not-for-profit,Unions/Associations,Transportation Union,Invite Code,0,0,0,0,0,0,,0
+85,RBC Insurance - Robert Allen,2855993479.0,White collar,Public,Professional Services,Financial Services,Invite Code,0,0,0,0,0,0,3.0,0
+86,Creative Destruction Lab,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+87,Bow Valley College,34329538080.0,Grey collar,Public,Education,Post-Secondary,Invite Code,0,1,1,0,0,0,367.0,0
+89,Shell Scotford,7023633481.0,Blue collar,Public,Energy,Oil & Gas Downstream,Invite Code,1,1,0,0,0,0,223.0,0
+93,Wodify Technologies,3430998374.0,White collar,Private,Technology,Fitness Software,Invite Code,0,0,0,0,0,0,7.0,0
+95,Calgary Economic Development,29950438659.0,White collar,Not-for-profit,Professional Services,Economic Development,Invite Code,1,1,0,0,0,0,65.0,0
+97,Yukon Energy Corp.,7983350591.0,Grey collar,Crown Corporation,Energy,Electric Utilities,Invite Code,0,0,0,0,0,0,4.0,0
+101,Sklar Wilton & Associates,3955879006.0,White collar,Private,Professional Services,Market Research,Invite Code,0,0,0,0,0,0,20.0,0
+107,Clinic Accelerator (contractors and small clinics),3961382268.0,White collar,Private,Healthcare,Healthcare Services,Invite Code,0,0,0,0,0,0,1.0,0
+113,Almita Piling,3206612346.0,Blue collar,Private,Construction,Foundation Services,Invite Code,0,0,0,0,0,0,22.0,0
+115,Almita Piling (Manufacturing),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+116,Almita Piling (Field Workers),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,3.0,0
+123,Adlib Leadership,2856188015.0,White collar,Private,Technology,Document Management,Invite Code,0,0,0,0,0,0,17.0,0
+132,High Street Insurance,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,11.0,0
+133,Almita Piling Spouses,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,4.0,0
+135,LNG Canada (fluor),4933583000.0,Unspecified,Unspecified,Energy,Unspecified,Invite Code,1,1,0,0,0,0,633.0,0
+138,Curve Distribution,4590766587.0,Blue collar,Private,Retail,Distribution,Invite Code,0,0,0,0,0,0,31.0,0
+139,Adlib,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,11.0,0
+147,Edmonton Community Foundation,4712641418.0,White collar,Not-for-profit,Public Services,Community Foundation,Invite Code,0,0,0,0,0,0,7.0,0
+150,Field Safe Solutions,5007488066.0,White collar,Private,Technology,Safety Software,Invite Code,0,0,0,0,0,0,19.0,0
+155,BJM - LNGC,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+6,Trimac Transportation,2258821951.0,Blue collar,Private,Transportation,Trucking,Invite Code,0,0,0,0,0,0,,0
+8,Immigrant Services Calgary,4171613855.0,Grey collar,Not-for-profit,Public Services,Community Services,Eligibility File,1,1,1,0,0,0,101.0,0
+11,Rugby Canada WOMEN,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+12,Canadian Sport Institute Pacific,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,3.0,0
+17,USA Hockey,2454035347.0,White collar,Not-for-profit,Sport,National Sports Organization,Invite Code,0,0,0,0,0,0,1.0,0
+21,Westcor Construction Ltd.,34345957816.0,Blue collar,Private,Construction,General Contracting,Invite Code,0,0,0,0,0,0,3.0,0
+26,SAIT,2626298783.0,Grey collar,Public,Education,Post-Secondary,Invite Code,0,0,0,0,0,0,1.0,0
+30,Skills Canada Alberta (Secondary),2789414370.0,Grey collar,Public,Education,Post-Secondary,Invite Code,0,0,0,0,0,0,31.0,0
+34,TEC Canada,31125986051.0,White collar,Private,Professional Services,Executive Education,Invite Code,0,0,0,0,0,0,22.0,0
+36,"Concord Hospitality Enterprises Company, LLC",2845424425.0,Blue collar,Private,Hospitality and Tourism,Hotel Management,Invite Code,0,0,0,0,0,0,28.0,0
+48,SAIT (staff and students),8426313804.0,Grey collar,Public,Education,Post-Secondary,Invite Code,1,1,1,0,0,0,2293.0,0
+49,Platform Calgary,2900674104.0,White collar,Not-for-profit,Professional Services,Tech Incubator,Invite Code,0,0,0,0,0,0,14.0,0
+55,Skills Canada Alberta (Post-Secondary),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,4.0,0
+58,Canadian Sport Institute Pacific,2380119396.0,White collar,Not-for-profit,Sport,Sports Development,Invite Code,0,0,0,0,0,0,,0
+61,Alberta Central,2150565813.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,1,0,0,0,85.0,0
+64,Western University,30714969529.0,White collar,Public,Education,Post-Secondary,Invite Code,0,0,0,0,0,0,1.0,0
+65,Trimac (ISAAC),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+70,EcoJustice,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,4.0,0
+71,Surerus Pipeline Inc.,3841073914.0,Blue collar,Private,Energy,Oil & Gas Midstream,Invite Code,0,0,0,0,0,0,,0
+79,CHMA Calgary,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+80,Chartered Professionals in Human Resources (CPHR),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,10.0,0
+84,Superior Tank Lines,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+88,ENMAX (Maine),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,39.0,0
+90,BC Hydro,19381958912.0,Grey collar,Crown Corporation,Energy,Power Generation,Invite Code,0,0,0,0,0,0,4.0,0
+91,Alberta Health Services,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+96,SAIT (obsolete),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+98,Integra Connects,6598411548.0,White collar,Private,Technology,Healthcare IT,Invite Code,0,0,0,0,0,0,11.0,0
+100,Bethany Care,2583096595.0,Grey collar,Not-for-profit,Healthcare,Senior Care,Eligibility File,1,1,1,0,0,0,411.0,0
+102,Sklar Wilton (spouses),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,2.0,0
+103,Craven Sports,3919313596.0,Blue collar,Private,Retail,Sporting Goods,Invite Code,0,0,0,0,0,0,8.0,0
+104,Amgen expansion,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+105,AltaGas,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,6.0,0
+106,Capital Region Housing,6661280298.0,Grey collar,Government-funded,Real Estate,Affordable Housing,Invite Code,0,0,0,0,0,0,13.0,0
+108,ENMAX (Board),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+109,AltaLink,30681592936.0,Blue collar,Private,Utilities,Electric Transmission,Invite Code,0,0,0,0,0,0,22.0,0
+110,Dress for Success Toronto,4136653456.0,Grey collar,Not-for-profit,Public Services,Community Services,Invite Code,0,0,0,0,0,0,4.0,0
+112,Carbert Waite LLP,3980635426.0,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,16.0,0
+117,Kneaded Care Inc.,4072923389.0,Blue collar,Private,Healthcare,Massage Therapy,Invite Code,0,0,0,0,0,0,3.0,0
+120,De Beers,2855993498.0,Blue collar,Private,Mining,Diamond Mining,Invite Code,0,0,0,0,0,0,11.0,0
+122,Township of The Archipelago,4160598528.0,Unspecified,Unspecified,Public Administration,Unspecified,Invite Code,0,1,0,0,0,0,8.0,0
+124,NAIT Students,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+125,Altalink Spouses,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+130,Hexion,9807038298.0,Blue collar,Private,Manufacturing,Specialty Chemicals,Invite Code,0,0,0,0,0,0,26.0,0
+134,Getty Images Canada PIP,4556473566.0,White collar,Private,Media,Stock Photography,Invite Code,0,0,0,0,0,0,9.0,0
+136,Shell Polymers/Pennsylvania Chemicals (Asset team),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+141,Adlib for Spouses,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,3.0,0
+142,Shell Polymers: Commercial,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+143,Shell Polymers: Project,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,,0
+148,University of Calgary Study Investigators,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,9.0,0
+151,AdaptiveYYC,15802359423.0,White collar,Private,Technology,Adaptive Technology,Invite Code,0,0,0,0,0,0,271.0,0
+152,University of Calgary Study Control Group,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,3.0,0
+156,Wealth Enhancement Group,4559201586.0,White collar,Private,Professional Services,Financial Services,Invite Code,0,0,0,0,0,0,18.0,0
+157,Calgary Foothills Soccer Club,30723005472.0,Grey collar,Not-for-profit,Sport,Soccer Club,Invite Code,0,0,0,0,0,0,22.0,0
+160,Fuelled,5094202542.0,Unspecified,Unspecified,Energy,Unspecified,Invite Code,0,0,0,0,0,0,11.0,0
+161,Grasslands Public Schools,4583654140.0,Grey collar,Public,Education,K-12,Invite Code,1,1,0,0,0,0,347.0,0
+166,Rocky Mountain Aircraft Family,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,10.0,0
+169,Fairfield Watson,5121246104.0,White collar,Private,Professional Services,Financial Services,Invite Code,0,0,0,0,0,0,16.0,0
+170,Fairfield Watson Family,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,1,0,0,0,0,1.0,0
+172,First Onsite,6118799111.0,Blue collar,Private,Construction,Restoration Services,Invite Code,1,1,0,0,0,0,612.0,0
+175,Family Transition Place,5261416654.0,Grey collar,Not-for-profit,Public Services,Social Services,Invite Code,1,1,0,0,0,0,50.0,0
+178,Moodys Private Client LLP,5434273651.0,White collar,Private,Professional Services,Financial Services,Invite Code,0,1,0,0,0,0,15.0,0
+181,Olds College Students,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,67.0,0
+185,Righteous Gelato,4883702555.0,Blue collar,Private,Hospitality and Tourism,Restaurant and Bar,Invite Code,0,0,0,0,0,0,31.0,0
+188,Firma,4696064020.0,White collar,Private,Professional Services,Financial Services,Invite Code,0,1,0,0,0,0,44.0,0
+192,CDIC,3923866278.0,White collar,Crown Corporation,Professional Services,Financial Services,Invite Code,1,1,1,0,0,0,190.0,0
+193,AFSC,2908353243.0,Grey collar,Crown Corporation,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,290.0,0
+194,Velvet Energy,5120805815.0,White collar,Private,Energy,Oil & Gas Upstream,Invite Code,0,0,0,0,0,0,43.0,0
+199,Metro Community Housing Association,5289012289.0,White collar,Unspecified,Public Services,Unspecified,Invite Code,0,0,0,0,0,0,25.0,0
+203,SaskPower,34329538075.0,Grey collar,Crown Corporation,Utilities,Electric Utilities,Invite Code,1,0,1,0,0,0,882.0,0
+204,LLSC,18601815328.0,Grey collar,Not-for-profit,Healthcare,Cancer Support,Invite Code,1,1,0,0,0,0,52.0,0
+206,AdaptiveWEC,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,12.0,0
+209,Deer Park,7497922233.0,Blue collar,Private,Manufacturing,Refining,Invite Code,0,1,0,0,0,0,77.0,0
+215,City of Saskatoon,2856187922.0,Grey collar,Government-funded,Public Administration,Local Government,Invite Code,1,1,1,0,0,0,326.0,0
+219,College of the North Atlantic [students],7477914653.0,Grey collar,Public,Education,Post-Secondary,Invite Code,1,0,0,0,0,0,171.0,0
+221,Yukon University,5509702260.0,Grey collar,Public,Education,Post-Secondary,Invite Code,0,0,0,0,0,0,37.0,0
+224,Litco Law,5247549175.0,White collar,Private,Professional Services,Legal Services,Invite Code,1,1,0,0,0,0,126.0,0
+226,BP,19381807018.0,White collar,Public,Energy,Oil & Gas Integrated,Invite Code,0,0,0,0,0,0,43.0,0
+228,Boise Cascade,6791184047.0,Blue collar,Public,Manufacturing,Building Materials,Invite Code,1,1,0,0,0,0,126.0,0
+230,Investor Demo,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,4.0,0
+238,Graham - Staff,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,2.0,0
+240,Graham - All Codes,2906899933.0,Blue collar,Private,Construction,General Contracting,Invite Code,1,1,1,0,0,0,632.0,0
+246,CHSSN,7393563693.0,Grey collar,Not-for-profit,Healthcare,Community Health,Invite Code,0,0,0,0,0,0,74.0,0
+249,Satterfield & Pontikes Construction,4305876552.0,Blue collar,Private,Construction,General Contracting,Invite Code,1,1,0,0,0,0,100.0,0
+254,TELUS,30738552464.0,White collar,Public,Telecommunications,Telecom Services,Invite Code,1,1,1,0,0,0,182.0,0
+257,Keller PIP,19397028535.0,Blue collar,Private,Construction,Piling/Infrastructure,Invite Code,0,0,0,0,0,0,22.0,0
+259,Mattr,2856214099.0,Blue collar,Private,Construction,Industrial Services,Eligibility File,1,1,1,0,0,0,815.0,0
+262,BC Wildfire,3375915410.0,Blue collar,Government-funded,Public Services,Emergency Services,Invite Code,0,0,0,0,0,0,52.0,0
+263,Martin Henry,34273819768.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,0,0,0,0,0,30.0,0
+264,Shell Polymers (consolidated),4434785271.0,Blue collar,Public,Manufacturing,Petrochemicals,Invite Code,1,1,1,0,0,0,153.0,0
+268,TELUS Spark Science Centre,6002176516.0,Grey collar,Not-for-profit,Education,Science Center,Invite Code,1,0,0,0,0,0,72.0,0
+273,Lane Quinn,8516425624.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,19.0,0
+281,Empora Title,8143364696.0,White collar,Private,Real Estate,Title Services,Invite Code,1,1,0,0,0,0,31.0,0
+283,PBR Enterprises,8983241515.0,Blue collar,Private,Hospitality and Tourism,Professional Bull Riders,Invite Code,0,1,0,0,0,0,9.0,0
+285,Conoco Phillips,4313086316.0,White collar,Public,Energy,Oil & Gas Upstream,Invite Code,0,0,0,0,0,0,2.0,0
+288,LNG Canada,6708377518.0,Blue collar,Private,Energy,LNG Specific,Invite Code,1,1,0,0,0,0,42.0,0
+290,Silverberg Group,2593909075.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,14.0,0
+294,Apache,33049325970.0,Blue collar,Public,Energy,Oil & Gas Upstream,Eligibility File,1,1,1,0,0,0,606.0,0
+303,SOLO web trials,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,1
+304,Idaho Forestry Group,8876665772.0,Blue collar,Unspecified,Agriculture,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+305,SAIT MHFT,8399819631.0,Grey collar,Public,Education,Post-Secondary,Invite Code,0,0,0,0,0,0,86.0,0
+307,Arctic Canadian Diamond Company,10041308730.0,Blue collar,Private,Mining,Diamond Mining,Eligibility File,1,1,0,0,0,0,166.0,0
+309,HSBC Prairies,42179525145.0,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,73.0,0
+316,Global Fusion Coating Inc.,15599014144.0,Blue collar,Private,Manufacturing,Industrial Coatings,Invite Code,1,0,0,0,0,0,1.0,0
+319,Benefits Alliance,10069627963.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,5.0,0
+325,Bloom Benefits Group,15517726891.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,6.0,0
+329,Calgary Rangers Soccer Club,17345669516.0,Grey collar,Not-for-profit,Sport,Soccer Club,Invite Code,0,0,0,0,0,0,2.0,0
+332,Skate Canada,17383842361.0,White collar,Not-for-profit,Sport,National Sports Organization,Invite Code,1,1,0,0,0,0,186.0,0
+337,Osler,2855993481.0,White collar,Private,Professional Services,Legal Services,Invite Code,1,0,1,0,0,0,24.0,0
+338,Wainbee ,6413071018.0,Blue collar,Private,Manufacturing,Industrial Equipment,Invite Code,1,0,1,0,0,0,209.0,0
+339,Toronto French School,5509707895.0,Grey collar,Private,Education,K-12,Eligibility File,1,0,1,0,0,0,109.0,0
+340,Propak,6088863376.0,Blue collar,#N/A,Energy,#N/A,Invite Code,1,1,0,0,0,0,87.0,0
+341,CSMI,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,1.0,0
+342,Origin Bank,5658450049.0,White collar,Public,Services,Financial Services,Invite Code,0,1,0,0,0,0,3.0,1
+345,Consulting House,10074435692.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,14.0,0
+346,Consulting House NB,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,1.0,0
+347,Riverside Natural Foods,30731221125.0,Grey collar,Private,Manufacturing,#N/A,Invite Code,1,1,0,0,0,0,2.0,1
+348,Gallagher Wellbeing,17302108514.0,White collar,Public,Services,Financial Services,Invite Code,1,1,0,0,0,0,2.0,1
+352,Northern Lakes College,3396534245.0,White collar,Public,Education,Post-Secondary,Invite Code,1,1,1,0,0,0,3.0,1
+355,CLAC,7807181593.0,#N/A,Not-for-profit,Unions/Associations,Trade Unions/Associations,Invite Code,1,1,1,0,0,0,2.0,1
+358,Calgary Gymnastics Centre,30733589684.0,Grey collar,Not-for-profit,Sport,Gymnastics Club,Invite Code,1,1,0,0,0,0,50.0,0
+360,KCB,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,1,0,0,0,22.0,1
+364,Lethbridge Chamber of Commerce,5046333059.0,White collar,Not-for-profit,Professional Services,Business Association,Invite Code,1,1,1,0,0,0,11.0,0
+366,Parachute For Pets ,16371779865.0,Grey collar,Not-for-profit,Public Services,Animal Welfare,Invite Code,1,0,0,0,0,0,7.0,0
+368,Winch Group 1,30681684006.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,,1
+369,Test,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,,1
+371,Oxford House Foundation of Canada,17299937971.0,Grey collar,Not-for-profit,Healthcare,Addiction Recovery,Invite Code,1,0,1,0,1,0,27.0,0
+375,Soccer Canada,8881725040.0,White collar,Not-for-profit,Sport,National Sports Organization,Invite Code,0,1,0,0,0,0,24.0,0
+380,HSPM,18997640038.0,White collar,Private,Healthcare,Practice Management,Invite Code,1,1,0,0,0,0,3.0,1
+382,SumSub,17192965643.0,White collar,Private,Technology,Identity Verification,Invite Code,1,1,1,0,0,0,11.0,1
+384,Wings of Power,23733716745.0,Grey collar,Unspecified,Public Services,Unspecified,Invite Code,1,0,1,0,1,0,21.0,0
+393,Corix(CA) De Services Limited Partnership,2642031821.0,White collar,Unspecified,Public Services,Unspecified,Eligibility File,1,0,1,0,1,1,94.0,0
+405,Stratus Electrical,18729347127.0,Blue collar,Private,Construction,Electrical Services,Invite Code,1,0,0,0,0,0,65.0,0
+407,Building Trades Alberta,22737569167.0,Blue collar,Unspecified,Construction,Unspecified,Invite Code,1,1,1,0,0,0,141.0,0
+408,GCL Diesel,19475174838.0,Blue collar,Private,Energy,Fuel Distribution,Eligibility File,1,0,1,0,1,0,69.0,0
+411,CRDSC - SDRCC,33107599112.0,White collar,Government-funded,Sport,Dispute Resolution,Invite Code,1,0,1,0,0,0,114.0,0
+412,Nurse Next Door ,2708565683.0,Grey collar,Private,Healthcare,Home Care,Invite Code,1,0,1,0,1,0,20.0,0
+413,Altec Intergrated Solutions Ltd.,19182744176.0,Blue collar,Private,Manufacturing,Industrial Equipment,Eligibility File,1,0,1,0,1,0,73.0,0
+415,Stronach International Inc,18593143845.0,White collar,Private,Diversified,Conglomerate,Invite Code,1,0,1,0,1,0,53.0,0
+416,Gymnastics Canada,30934848296.0,White collar,Not-for-profit,Sport,National Sports Organization,Invite Code,1,1,1,0,0,0,58.0,0
+417,Reuter Benefits,18431850819.0,White collar,Private,Professional Services,Financial Services,Eligibility File,1,1,0,0,0,0,12.0,0
+418,PACE ,16198121537.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,0,0,0,0,0,20.0,0
+421,Tri-ad International Freight Forwarders Ltd.,21976332878.0,Blue collar,Private,Transportation,Freight Forwarding,Invite Code,1,1,0,0,0,0,2.0,0
+422,Victoria Symphony ,31198683651.0,White collar,Not-for-profit,Hospitality and Tourism,Orchestra,Invite Code,1,0,1,0,1,0,12.0,0
+423,Onward Homes ,19010074222.0,White collar,Private,Real Estate,Property Management,Invite Code,1,0,1,0,1,0,2.0,0
+427,Music Play,20228331882.0,White collar,Unspecified,Media,Unspecified,Invite Code,1,0,1,0,1,0,20.0,0
+429,College of Alberta Dental Assistants,31209301897.0,White collar,Not-for-profit,Education,Professional Association,Invite Code,1,0,1,0,1,0,42.0,0
+430,Pelee Island Winery,21296046703.0,Blue collar,Private,Hospitality and Tourism,Restaurant and Bar,Invite Code,1,0,1,0,1,0,45.0,0
+431,Cowichan Sportsplex,16721501751.0,Grey collar,Not-for-profit,Sport,Sports Facility,Invite Code,1,0,1,0,1,0,,0
+434,Coast Mental Health,5388493431.0,Grey collar,Not-for-profit,Healthcare,Mental Health,Eligibility File,1,1,0,0,0,1,107.0,0
+435,Mancal Corporation,31043442545.0,White collar,Private,Diversified,Financial Services,Eligibility File,1,0,1,0,1,0,136.0,0
+437,Stoppler Hughes,16890788431.0,White collar,Private,Professional Services,Consulting,Invite Code,1,0,1,0,1,0,,0
+438,Next Architecture ,22064269170.0,White collar,Private,Services,#N/A,Invite Code,1,0,1,0,1,0,14.0,0
+439,City of Salem,30735813210.0,Grey collar,Government-funded,Public Administration,Local Government,Eligibility File,1,0,1,0,0,1,1474.0,0
+442,Lethbridge Polytechnic - Students,17231867295.0,Grey collar,Unspecified,Education,Unspecified,Eligibility File,1,0,1,0,0,0,155.0,0
+444,R. Rainforth & Sons Ltd.,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,0,0,0,0,1.0,0
+446,Antler Hill Welding Services Ltd.,22446165318.0,Blue collar,Private,Manufacturing,#N/A,Invite Code,1,0,0,0,0,0,2.0,0
+450,Proverus LLP,7206279290.0,White collar,Private,Services,Financial Services,Invite Code,1,0,0,0,0,0,7.0,0
+461,Maple Leaf Design & Construction Inc.,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,0,0,0,0,,0
+466,Glenlyon Norfolk School,33049331326.0,White collar,Not-for-profit,Education,#N/A,Invite Code,1,0,1,0,1,0,187.0,0
+470,2024 Sept Psych Safety Webinar,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,1,0,1.0,1
+471,Umoja Community Mosaic ,16721420906.0,Grey collar,Not-for-profit,Public Services,Social Services,Invite Code,1,0,1,0,1,0,,0
+474,Safe Care BC,20975999237.0,Grey collar,Not-for-profit,Healthcare,Healthcare Services,Invite Code,1,0,0,0,0,0,41.0,0
+477,Oakwood School,25136643126.0,Grey collar,Unspecified,Education,Unspecified,Eligibility File,1,1,0,0,0,0,40.0,0
+478,Aptum,5205500268.0,White collar,Private,Technology,IT Services,Invite Code,1,0,0,0,0,0,15.0,0
+479,Groupe CH,34182973571.0,White collar,Private,Media,#N/A,Invite Code,1,0,1,0,1,1,472.0,0
+480,TELUS Health Trials (no CERT),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,15.0,1
+481,TELUS Health Trials (CERT options),,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,1,0,2.0,1
+482,District Municipality of Muskoka,6413153623.0,Grey collar,Public,Public Services,Local Government,Invite Code,1,1,1,0,0,0,171.0,0
+493,Love for Lewiston Foundation,29642855338.0,White collar,Not-for-profit,Healthcare,Social Services,Invite Code,1,0,0,0,0,0,25.0,0
+495,Red Deer Polytechnic,31043447985.0,White collar,Public,Education,Post-Secondary,Invite Code,1,0,1,0,0,1,341.0,0
+496,Calgary Hitmen Ris+,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,1,1,1,0,25.0,1
+497,725072 Ontario Inc o/a Tommy's Motors,10556524388.0,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,0,0,0,0,4.0,0
+498,Moriyama Wolsey LLP,25808894333.0,Blue collar,Private,Manufacturing,Industrial Equipment,Invite Code,1,0,1,0,1,0,8.0,0
+499,TELUS,19034990464.0,White collar,Private,Healthcare,Healthcare IT,Eligibility File,1,0,1,0,1,0,450.0,0
+500,Prodigy Builders,33258093915.0,Blue collar,Private,Construction,#N/A,Invite Code,1,0,1,0,1,0,,0
+502,The Pounds Project,26380123509.0,Grey collar,Not-for-profit,Healthcare,Social Services,Invite Code,1,0,1,0,1,0,12.0,0
+503,Spec Furniture,15750442770.0,Blue collar,Private,Manufacturing,#N/A,Invite Code,1,0,1,0,1,0,72.0,0
+504,Island Health,5256908231.0,Grey collar,Public,Healthcare,Healthcare Services,Invite Code,1,0,0,0,0,0,35.0,0
+509,Northwestern Polytechnic,15979184969.0,White collar,Public,Education,Post-Secondary,Invite Code,1,0,1,0,1,0,53.0,0
+510,Town of Morinville,16702157683.0,Grey collar,Public,Public Administration,Local Government,Invite Code,1,0,1,0,1,0,207.0,0
+513,Ontario University Athletics,29254747514.0,White collar,Not-for-profit,Sport,#N/A,Eligibility File,1,0,1,0,1,0,8.0,0
+517,BC Construction Safety Alliance,4520570212.0,Blue collar,Not-for-profit,Construction,Trade Unions/Associations,Eligibility File,1,1,1,0,0,0,1.0,0
+518,Royal Lake of the Woods Yacht Club,16721323696.0,Grey collar,Private,Services,#N/A,Invite Code,1,0,1,0,1,0,51.0,0
+519,Elexicon Energy,7844533111.0,Grey collar,#N/A,Energy,Distribution,Eligibility File,1,0,1,0,1,0,298.0,0
+522,Pinellas County Schools,29283912854.0,White collar,Public,Education,#N/A,Invite Code,1,1,0,0,1,0,1.0,0
+523,Transdev,6088865672.0,Blue collar,Private,Transportation,Public Transportation,Eligibility File,1,0,1,0,1,0,40.0,0
+524,Prostate Cancer Canada,18081661763.0,White collar,Not-for-profit,Healthcare,Healthcare Services,Invite Code,1,0,1,0,1,0,114.0,0
+526,Hawkeye Industries,25612471947.0,Blue collar,Private,Manufacturing,Oil and Gas Services,Invite Code,1,0,1,0,1,0,25.0,0
+527,Calgary Academy,2499386067.0,White collar,Private,Education,#N/A,Invite Code,1,0,1,0,0,0,25.0,0
+528,City of Salem 1 ,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,0,1,,0
+529,City of Calgary,31209290252.0,Grey collar,Public,Public Administration,Local Government,Invite Code,1,0,1,0,1,1,1.0,0
+531,The Lung Health Clinic,29818105989.0,White collar,Not-for-profit,Healthcare,Healthcare Services,Eligibility File,1,0,1,0,1,0,8.0,0
+158,Grasslands Public Schools Family,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,0,0,0,0,28.0,0
+159,Alberta Health Services,36982247590.0,Grey collar,Government-funded,Healthcare,Healthcare Services,Invite Code,1,1,0,0,0,0,4121.0,0
+162,Calgary Foundation,2119991022.0,White collar,Not-for-profit,Public Services,Community Foundation,Invite Code,1,1,1,0,0,0,59.0,0
+163,Rocky Mountain Aircraft,5150174007.0,Blue collar,Private,Services,Aircraft Services,Invite Code,0,0,0,0,0,0,48.0,0
+165,Waypoints Community Services Association,5269433263.0,Grey collar,Not-for-profit,Public Services,Social Services,Invite Code,0,1,0,0,1,0,34.0,0
+167,Carpenter Funds,4578706245.0,White collar,Private,Professional Services,Financial Services,Invite Code,0,0,0,0,0,0,262.0,0
+168,Avanti,5341493467.0,White collar,Private,Technology,HR Software,Invite Code,0,0,0,0,0,0,60.0,0
+171,AIMS Community College,4543483541.0,Grey collar,Public,Education,Post-Secondary,Invite Code,0,0,0,0,0,0,99.0,0
+174,Olds College,3173477343.0,Grey collar,Public,Education,Post-Secondary,Invite Code,0,0,0,0,0,0,71.0,0
+177,Moodys Private Client LLP - Contractors,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,1.0,0
+180,JB Food Services/McDonalds,5445545416.0,Blue collar,Private,Hospitality and Tourism,Restaurant and Bar,Invite Code,1,1,0,0,0,0,27.0,0
+182,First Group America,4698050727.0,Blue collar,Private,Transportation,Public Transportation,Invite Code,0,0,0,0,0,0,1830.0,0
+187,University of Calgary IMRP,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,12.0,0
+190,Aims Community College Family,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,3.0,0
+191,Canadian Light Source,2856190884.0,White collar,Government-funded,Research,Scientific Research,Invite Code,1,1,0,0,0,0,118.0,0
+196,Action Group,34115325573.0,White collar,Private,Professional Services,Consulting,Invite Code,0,0,0,0,0,0,134.0,0
+197,Steel River Group,2856756185.0,Blue collar,Private,Construction,Industrial Services,Invite Code,1,1,1,0,0,0,76.0,0
+200,Shell Finance Downstream,6336281973.0,White collar,Public,Energy,Oil & Gas Downstream,Invite Code,0,0,0,0,0,0,38.0,0
+202,Calgary Drop-In Centre,31252585604.0,Grey collar,Not-for-profit,Public Services,Homeless Services,Invite Code,0,0,0,0,0,0,54.0,0
+205,LLSC Family,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,5.0,0
+210,College of the North Atlantic [employees],32167473065.0,Grey collar,Public,Education,Post-Secondary,Eligibility File,1,0,0,0,0,0,207.0,0
+218,Alberta Blue Cross: Youth campaign,7636359246.0,White collar,Not-for-profit,Healthcare,Health Insurance,Invite Code,0,0,0,0,0,0,6.0,0
+223,Shell Finance Global Downstream,37933648797.0,Unspecified,Unspecified,Energy,Unspecified,Invite Code,1,1,0,0,0,0,443.0,0
+229,Yukon University Students,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,0,0,0,0,18.0,0
+231,MegaSys Employees,31043441775.0,White collar,Private,Technology,Software,Invite Code,1,0,0,0,0,0,17.0,0
+234,BioTalent Canada,34161000228.0,White collar,Not-for-profit,Professional Services,Human Resources,Invite Code,0,1,0,0,0,0,15.0,0
+235,Business Council of Alberta - Employees,7325792617.0,White collar,Not-for-profit,Professional Services,Business Association,Invite Code,1,1,0,0,0,0,13.0,0
+253,Concentra Bank,32359276957.0,White collar,Private,Professional Services,Financial Services,Invite Code,0,0,0,0,0,0,7.0,0
+255,London Drugs,2709667743.0,Blue collar,Private,Retail,Pharmacy & General Merchandise,Invite Code,1,1,0,0,0,0,1641.0,0
+258,First Onsite (obsolete - old U.S. company),7488321544.0,Blue collar,Private,Construction,Restoration Services,Invite Code,0,0,0,0,0,0,,0
+265,Guy Fuels & Propane Inc.,7716254223.0,Blue collar,Private,Energy,Fuel Distribution,Invite Code,1,1,0,0,0,0,16.0,0
+266,Wyth Financial,8356071860.0,White collar,Private,Professional Services,Financial Services,Invite Code,0,0,0,0,0,0,11.0,0
+267,Connect First Credit Union,6336449397.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,1,0,0,0,159.0,0
+269,Canada Post,6571191437.0,Grey collar,Crown Corporation,Public Services,Postal Services,Invite Code,1,1,0,0,0,0,421.0,0
+274,LB Demo Company,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,1,0,0,0,0,3.0,0
+276,tbk Creative,6333667621.0,White collar,Private,Professional Services,Digital Marketing,Invite Code,1,0,0,0,0,0,34.0,0
+277,County of Lambton,6564082961.0,Grey collar,Government-funded,Public Administration,Local Government,Eligibility File,1,1,1,0,0,0,434.0,0
+278,Winnipeg Police Services,8783924013.0,Blue collar,Government-funded,Public Services,Law Enforcement,Invite Code,1,1,0,0,0,0,134.0,0
+280,Detroit Pistons,5385750189.0,White collar,Private,Sport,Professional Basketball,Invite Code,1,1,0,0,0,0,101.0,0
+292,Skyway,6851961718.0,Blue collar,Private,Construction,Scaffolding Services,Invite Code,1,1,0,0,0,0,45.0,0
+295,goeasy,31252587140.0,White collar,Public,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,885.0,0
+296,University of Calgary,29945680470.0,White collar,Public,Education,Post-Secondary,Eligibility File,1,1,0,0,0,0,755.0,0
+297,Panorama Mountain Resort,5262823634.0,Blue collar,Private,Hospitality and Tourism,Ski Resort,Eligibility File,1,1,1,0,0,0,181.0,0
+298,Revera,3152945842.0,Grey collar,Private,Healthcare,Senior Care,Invite Code,0,0,0,0,0,0,2.0,0
+299,Amico,5546248107.0,Blue collar,Private,Manufacturing,Healthcare Equipment,Eligibility File,1,1,1,0,0,0,176.0,0
+300,Denver Broncos,9655410609.0,White collar,Private,Sport,Professional Football,Invite Code,1,1,0,0,0,0,106.0,0
+306,Orpyx,6710483997.0,White collar,Private,Healthcare,Medical Devices,Invite Code,0,0,0,0,0,0,13.0,0
+308,Circle 5,10682191944.0,Blue collar,Private,Manufacturing,Industrial Equipment,Invite Code,1,1,0,0,0,0,61.0,0
+310,Shell Contract and Procurement,15486801278.0,White collar,Public,Energy,Oil & Gas Integrated,Invite Code,1,1,0,0,0,0,322.0,0
+313,AIMCO,32341165200.0,White collar,Crown Corporation,Professional Services,Financial Services,Invite Code,1,1,1,0,0,0,355.0,0
+314,Saskatoon Police Service,45142916368.0,Blue collar,Government-funded,Public Services,Law Enforcement,Invite Code,1,1,0,0,0,0,98.0,0
+322,Murphys Law,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,7.0,0
+323,Bass Installation,15458922585.0,Blue collar,Private,Construction,Installation Services,Invite Code,1,1,0,0,0,0,74.0,0
+327,Green Benefits,47566493755.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,18.0,0
+328,PCL Construction,2642031812.0,Blue collar,Private,Construction,General Contracting,Invite Code,1,1,0,0,0,0,243.0,0
+330,Alternative Residences Alternatives,16055481619.0,Grey collar,Not-for-profit,Healthcare,Residential Care,Invite Code,1,1,1,0,0,0,75.0,0
+331,Promondo,15508553002.0,White collar,Private,Sport,#N/A,Invite Code,1,1,0,0,0,0,3.0,0
+333,Harvard Developments ,17232333467.0,Unspecified,Unspecified,Real Estate,Unspecified,Invite Code,1,1,0,0,0,0,1.0,1
+334,SaskWater,2855978002.0,Grey collar,Crown Corporation,Utilities,Water Utilities,Invite Code,1,1,1,0,0,0,134.0,0
+335,Ajax Paving,9951214616.0,Blue collar,Private,Construction,Civil Construction,Invite Code,0,1,0,0,0,0,1.0,1
+336,TELUS Health,17170912289.0,White collar,Public,Technology,Healthcare IT,Eligibility File,1,1,1,0,0,0,95.0,0
+343,Media Cause,17286869258.0,White collar,Not-for-profit,Media,Digital Marketing,Invite Code,0,1,0,0,0,0,6.0,1
+344,ACESS Employment,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,2.0,1
+349,Highroads Medical Clinics,16593244699.0,White collar,Private,Healthcare,Medical Clinics,Invite Code,1,1,1,0,0,0,55.0,0
+350,Symcor,5436939660.0,White collar,Private,Technology,Financial Services,Invite Code,1,1,0,0,0,0,2.0,1
+351,Strada Healthcare ,15843009192.0,Grey collar,Private,Healthcare,Healthcare Services,Invite Code,1,1,0,0,0,0,1.0,1
+356,City of West Kelowna,9401058310.0,Grey collar,Government-funded,Public Administration,Local Government,Invite Code,1,0,0,0,1,0,3.0,1
+357,Bell and Howell,18466654542.0,Blue collar,Private,Manufacturing,Automation Equipment,Eligibility File,1,0,0,0,0,0,30.0,0
+359,CPE Systems Trial,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,0,0,1,0,0,0,1.0,1
+363,CERT Trial,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,1,0,464.0,1
+365,Benefit Source Broker,9926830147.0,White collar,Private,Services,Financial Services,Invite Code,0,0,0,0,0,0,1.0,1
+367,CFPC,3366601899.0,White collar,Not-for-profit,Education,Professional Association,Invite Code,0,1,0,0,0,0,,1
+370,CPE Systems,18385770298.0,White collar,Private,Technology,IT Services,Invite Code,1,0,1,0,1,0,10.0,0
+372,Upland Hills Health,18172288367.0,Grey collar,Private,Healthcare,Hospital,Invite Code,0,1,0,0,0,0,8.0,1
+373,Retention.com,18802412670.0,White collar,Private,Technology,Customer Retention Software,Invite Code,0,1,0,0,0,0,3.0,1
+374,Assisted Living and Social Services - GOA Pilot,35983603570.0,Grey collar,Unspecified,Public Administration,Unspecified,Eligibility File,1,1,1,0,0,0,1406.0,0
+376,Skyward,30681592932.0,White collar,Private,Technology,Education Software,Invite Code,1,1,0,0,0,0,,1
+381,Points Athabasca,19161573445.0,Blue collar,Private,Construction,Civil and Industrial,Invite Code,1,1,1,0,0,0,2.0,1
+383,First Nations Information Governance Centre,19070831033.0,White collar,Not-for-profit,Public Services,Indigenous Data Governance,Eligibility File,1,0,1,0,1,0,73.0,0
+385,Waterloo Wellington Flight Centre,15643438452.0,Blue collar,Private,Education,Flight Training,Invite Code,1,1,0,0,0,0,12.0,0
+386,OK Tire Etobicoke,48896584799.0,Blue collar,Private,Retail,Automotive Services,Invite Code,1,1,0,0,0,0,3.0,0
+387,Winch Group Trial,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,,1
+388,TradeUp,40781390953.0,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,307.0,0
+390,Bridgewell,18003011112.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,14.0,0
+391,Bexar County,19165039228.0,Grey collar,Government-funded,Public Administration,Local Government,Invite Code,0,1,0,0,0,0,2.0,1
+392,Kepler Space,18780489912.0,White collar,Private,Technology,Space Technology,Eligibility File,1,0,1,0,1,0,251.0,0
+394,Canada West Mechanical Ltd.,23233371470.0,Blue collar,Unspecified,Manufacturing,Unspecified,Invite Code,1,0,1,0,1,0,2.0,0
+395,Harper Grey LLP,6304511541.0,White collar,Private,Professional Services,Legal Services,Invite Code,1,1,0,0,0,0,99.0,0
+396,AARO,23168980994.0,White collar,Unspecified,Retail,Unspecified,Invite Code,1,1,0,0,0,0,10.0,0
+397,ATB Small Business Experience,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,6.0,0
+398,GTC,5983660866.0,White collar,Private,Professional Services,Consulting,Invite Code,1,1,1,0,0,0,13.0,1
+400,United Active Living,15164794187.0,Grey collar,Private,Healthcare,Senior Care,Invite Code,1,1,1,0,0,0,24.0,0
+401,Brenda Strafford Foundation,18604727988.0,Grey collar,Not-for-profit,Healthcare,Senior Care,Eligibility File,1,1,1,0,0,0,474.0,0
+402,Town of High River,18819320087.0,Grey collar,Government-funded,Public Administration,Local Government,Eligibility File,1,0,1,0,1,0,211.0,0
+403,SOLO+TEAM Trial,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,0,0,54.0,1
+404,CERT+SOLO+TEAM Trial,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,1,0,0,0,171.0,1
+406,Middlesex-London Paramedic Service ,30995066292.0,Blue collar,Government-funded,Public Services,Emergency Services,Eligibility File,1,0,1,0,1,0,493.0,0
+409,Northern Vision Development LP,22066576481.0,White collar,Private,Real Estate,Property Development,Eligibility File,1,0,1,0,1,0,474.0,0
+410,Afognak Native Corporation,20115425641.0,Grey collar,Private,Diversified,Alaska Native Corporation,Invite Code,1,0,1,0,1,0,5.0,0
+414,TecAlliance,29950437914.0,White collar,Private,Technology,Automotive Data,Invite Code,1,0,1,0,1,0,28.0,0
+419,St. Mary's University ,3229177963.0,Unspecified,Unspecified,Education,Unspecified,Eligibility File,1,0,1,0,1,0,158.0,0
+420,Redcliffe Financial,18431786395.0,White collar,Private,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,6.0,0
+424,STARS,2856214135.0,Blue collar,Not-for-profit,Healthcare,Air Ambulance,Eligibility File,1,0,1,0,1,1,173.0,0
+425,Mountain View Benefits,18362620703.0,#N/A,#N/A,Professional Services,#N/A,Eligibility File,1,1,0,0,0,0,1.0,0
+428,Stasis Rehabilitation,20648091471.0,White collar,Private,Healthcare,Rehabilitation,Invite Code,1,0,1,0,1,0,6.0,0
+432,Cowichan Valley Regional District ,32412029367.0,Grey collar,Not-for-profit,Public Administration,Sports Facility,Invite Code,1,0,1,0,1,0,338.0,0
+433,Morgan Construction,2938929860.0,Blue collar,Private,Construction,Civil Construction,Invite Code,1,0,1,0,1,0,11.0,0
+436,Water Security Agency,5262774506.0,Grey collar,Crown Corporation,Public Administration,Water Utilities,Eligibility File,1,0,1,0,1,0,352.0,0
+440,Artenal Motors Limited ,23168977512.0,Blue collar,Private,Transportation,Automotive Services,Invite Code,1,1,0,0,0,0,1.0,0
+441,Encore Business Solutions,31198650961.0,White collar,Private,Technology,Consulting,Invite Code,1,1,1,0,0,0,2.0,1
+443,Jenkins Marzban Logan,22270630204.0,White collar,#N/A,Professional Services,Legal Services,Invite Code,1,0,1,0,1,0,13.0,0
+449,Yellowhead Koinonia Christian School Society,5206862271.0,Grey collar,Public,Education,#N/A,Invite Code,1,0,0,0,0,0,7.0,0
+453,Rocky Support Services Society,7431558313.0,White collar,Not-for-profit,Healthcare,Social Services,Invite Code,1,0,0,0,0,0,9.0,0
+462,"Salomons Commercial, through its partners 1730521 AB Ltd. & FCFL Holdings Ltd.",,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,0,0,0,0,3.0,0
+465,WHL,2909700542.0,White collar,Private,Sport,Junior Ice Hockey League,Invite Code,1,0,0,0,0,0,51.0,0
+467,Alberta Elevating Devices and Amusement Rides Safety,9835611833.0,White collar,Not-for-profit,Public Services,Infrastructure Services,Invite Code,1,0,1,0,1,0,27.0,0
+468,UPSTREAM - The Breakfast Club,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,1,0,9.0,0
+475,SMS Engineering ,18601423412.0,White collar,Private,Professional Services,Electrical Services,Invite Code,1,0,1,0,1,1,86.0,0
+476,Prince Albert Police,22091929897.0,Blue collar,Public,Public Services,Law Enforcement,Invite Code,1,1,1,0,0,0,104.0,0
+485,Respect in Sport Plus Canadian Pilot,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,1,1,1,1,45.0,0
+487,IUOE Local 955,21047880708.0,Blue collar,Not-for-profit,Unions/Associations,Trade Unions/Associations,Invite Code,1,0,1,0,1,0,53.0,0
+489,Brain Injury Services Ontario,23735774731.0,Grey collar,Not-for-profit,Healthcare,Rehabilitation,Invite Code,1,0,1,0,1,0,13.0,0
+501,High Tide,6261026682.0,Grey collar,Public,Retail,Distribution,Invite Code,1,0,1,0,1,0,6.0,0
+505,Top Hat,2642029643.0,White collar,Private,Education,Education Software,Invite Code,1,0,0,0,0,0,46.0,0
+506, Queensway Carleton Hospital,29489917212.0,Grey collar,Public,Healthcare,Hospital,Eligibility File,1,0,1,0,1,0,159.0,0
+507,City of Swift Current,44952708789.0,Grey collar,Public,Public Administration,Local Government,Eligibility File,1,0,1,0,1,0,66.0,0
+508,Kids Included (GRIT),20656457540.0,White collar,Not-for-profit,Education,Social Services,Invite Code,1,0,1,0,1,0,171.0,0
+512,Lethbridge Polytechnic - Staff,3157537504.0,White collar,Public,Education,Post-Secondary,Eligibility File,0,0,1,0,0,0,378.0,0
+514,Flying Dust First Nation,23724477341.0,White collar,#N/A,Public Administration,Community Services,Invite Code,1,0,1,0,0,0,42.0,0
+520,AltaSteel ,18267126290.0,Blue collar,Private,Manufacturing,#N/A,Invite Code,1,0,1,0,1,1,326.0,0
+521,Vaillancourt’s Minit Muffler o/a True Centre Auto Service,6076817944.0,Blue collar,Unspecified,Manufacturing,Unspecified,Invite Code,1,1,0,0,0,0,6.0,0
+530,Saskatchewan Crop Insurance Corporation (SCIC),5651754925.0,White collar,Public,Agriculture,Financial Services,Eligibility File,1,0,1,0,1,1,483.0,0
+533,The Glencoe Club,2856214136.0,White collar,Private,Hospitality and Tourism,Sports Facility,Eligibility File,1,0,1,0,1,0,277.0,0
+534,Shur-Gro Farm Services,16721492066.0,Blue collar,Private,Agriculture,Sustainability/Environmental Services,Invite Code,1,0,1,0,1,0,143.0,0
+537,Vestacon,30667908723.0,Blue collar,Private,Construction,#N/A,Invite Code,1,0,1,0,1,0,96.0,0
+538,Alberta Theatre Projects,2641172881.0,White collar,Unspecified,Media,Unspecified,Invite Code,1,0,1,0,1,0,13.0,0
+539,Central Import Automotive Services Inc.,16156805456.0,White collar,Private,Real Estate,Property Management,Invite Code,1,1,0,0,0,0,,0
+541,Stratford Hall IB World School,30374299474.0,White collar,Private,Education,#N/A,Invite Code,1,0,1,0,1,1,49.0,0
+542,Johnson Shaw Inc.,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,0,0,0,0,4.0,0
+547,Medicine Hat College,3161070594.0,White collar,Public,Education,Post-Secondary,Invite Code,1,0,1,0,1,0,245.0,0
+548,Indigenous Justice Centre of Alberta,31173331266.0,White collar,Not-for-profit,Services,Legal Services,Eligibility File,1,0,1,0,0,0,12.0,0
+532,Triton Verify,29953845400.0,White collar,Private,Technology,Security Services,Invite Code,1,0,1,0,1,0,86.0,0
+536,Borger Group of Companies,44983469480.0,Blue collar,Private,Construction,Civil Construction,Invite Code,1,0,1,0,1,0,1.0,0
+540,The Alex,2856199974.0,White collar,Not-for-profit,Healthcare,Mental Health,Invite Code,1,0,1,0,1,0,338.0,0
+544,Brazeau County,17231848474.0,White collar,Public,Public Administration,Local Government,Invite Code,1,0,1,0,1,0,112.0,0
+545,Wila Dildilsdi’m,26295074904.0,White collar,Unspecified,Media,Unspecified,Eligibility File,1,0,1,0,0,0,14.0,0
+549,Coast Mountain Hydro Services,22428805145.0,Blue collar,Private,Construction,Civil Construction,Invite Code,1,0,1,0,1,0,7.0,0
+552,Canadian Natural,2575431150.0,Unspecified,Unspecified,Energy,Unspecified,Eligibility File,1,0,1,0,0,0,1399.0,0
+553,MHAM CHALLENGERS,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,0,0,0,0,8.0,1
+558,Meadowridge School,8304670232.0,Grey collar,Unspecified,Education,Unspecified,Eligibility File,1,0,1,0,1,0,107.0,0
+561,Jayman Built,2856199984.0,Blue collar,Unspecified,Construction,Unspecified,Invite Code,1,0,1,0,1,0,34.0,0
+565,McAsphalt Industries Limited,34372746633.0,Blue collar,Unspecified,Construction,Unspecified,Invite Code,1,0,1,0,1,0,75.0,0
+566,HV Sport Trials,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,1,1,0,157.0,1
+570,Vaccine and Infectious Disease Organization,44983346226.0,Grey collar,Unspecified,Healthcare,Unspecified,Invite Code,1,0,1,0,1,0,105.0,0
+571,Trico Homes,2642036882.0,Blue collar,Private,Construction,Unspecified,Eligibility File,1,0,1,0,1,1,191.0,0
+574,Aspen Property Management LP,6088863381.0,White collar,Unspecified,Real Estate,Unspecified,Invite Code,1,0,1,0,1,0,136.0,0
+577,South Country Coop Ltd,23023400093.0,Unspecified,Unspecified,Retail,Unspecified,Eligibility File,1,0,1,0,1,1,385.0,0
+578,Brookfield Seton,35878190429.0,Unspecified,Unspecified,Real Estate,Unspecified,Invite Code,1,0,1,0,1,0,3.0,0
+580,Information Services Corporation (ISC),2855800838.0,Unspecified,Unspecified,Services,Unspecified,Invite Code,1,0,1,0,1,1,69.0,0
+584,Northern Village of Air Ronge,29919293472.0,Unspecified,Unspecified,Public Administration,Unspecified,Invite Code,1,0,1,0,1,0,10.0,0
+585,Rosedale Golf Club,40705474587.0,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,1,0,0,0,0,7.0,0
+587,Shawnigan Lake School,29796756756.0,Unspecified,Unspecified,Education,Unspecified,Invite Code,1,0,1,0,1,1,225.0,0
+590,Valhalla Refrigeration Ltd.,37409172250.0,Unspecified,Unspecified,Services,Unspecified,Invite Code,1,0,1,0,1,0,3.0,0
+593,Summit Nanotech,44952784657.0,Unspecified,Unspecified,Mining,Unspecified,Eligibility File,1,0,1,0,1,0,79.0,0
+594,Flex Sports,38746725440.0,Unspecified,Unspecified,Sport,Unspecified,Invite Code,1,0,1,1,1,1,22.0,0
+596,First Nations Housing Professionals Association,38117831499.0,Unspecified,Unspecified,Unions/Associations,Unspecified,Eligibility File,1,0,1,0,1,0,29.0,0
+599,Trez Capital,4547235874.0,Unspecified,Unspecified,Real Estate,Unspecified,Invite Code,1,0,1,0,1,0,147.0,0
+602,Driving Force ,35128110379.0,Unspecified,Unspecified,Transportation,Unspecified,Eligibility File,1,0,1,0,1,0,1.0,0
+605,Canadian Institute for Health Information,3375876132.0,Unspecified,Unspecified,Healthcare,Unspecified,Eligibility File,1,0,1,0,0,0,157.0,0
+606,Professional Excavators & Construction Inc.,40760610439.0,Unspecified,Unspecified,Construction,Unspecified,Eligibility File,1,0,1,0,1,0,32.0,0
+610,North Bay Police,8536427829.0,Unspecified,Unspecified,Public Administration,Unspecified,Eligibility File,1,0,1,0,1,0,117.0,0
+612,MacroMind Media Inc.,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,1,0,1,1,51.0,0
+613,Globotech Inc,43011203768.0,Unspecified,Unspecified,Technology,Unspecified,Eligibility File,1,0,0,0,0,0,12.0,0
+615,ROSEN Canada Inc.,4175552088.0,Unspecified,Unspecified,Energy,Unspecified,Eligibility File,1,0,1,0,1,0,,0
+617,Silvertip Resort,37320396647.0,Unspecified,Unspecified,Hospitality and Tourism,Unspecified,Eligibility File,1,0,1,0,1,0,17.0,0
+620,Test Questions Company,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,1,1,0,0,0,2.0,0
+621,Trial - SOLO & CERT,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,0,1,6.0,1
+624,The Credit Counselling Society / La Société de Conseil en Crédit,3175192594.0,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,0,0,13.0,1
+625,Good Spirit SD,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,1,1,0,5.0,1
+627,NorWOSSA,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,1,1,1,0,1.0,1
+628,International Ice Hockey Federation (IIHF),,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,2.0,0
+630,Fiona Test company,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,1,0,0,1,0,,0
+511,Inactive - NorQuest College,2587485715.0,Grey collar,Public,Education,Post-Secondary,Invite Code,1,0,1,0,1,0,119.0,0
+207,inactive - OMERS Oxford,6617585268.0,White collar,Private,Real Estate,Property Management,Invite Code,1,1,1,0,0,0,970.0,0
+208,inactive - Rise CPA,6002760303.0,White collar,Private,Professional Services,Accounting,Invite Code,1,1,0,0,0,0,64.0,0
+261,inactive - Cenovus,2071364137.0,White collar,Public,Energy,Oil & Gas Upstream,Invite Code,0,0,0,0,0,0,48.0,0
+399,Scioto Smiles,18801832457.0,Grey collar,Unspecified,Healthcare,Unspecified,Invite Code,1,0,1,0,0,0,24.0,0
+631,Terry Fox Foundation / Terry Fox Research Institute,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,2.0,0
+637,OECM,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,1.0,0
+550,College of Physiotherapists of Alberta,30432049547.0,White collar,Public,Education,Post-Secondary,Invite Code,1,0,1,0,1,0,13.0,0
+554,Leduc County,15833891914.0,Grey collar,Unspecified,Public Administration,Unspecified,Eligibility File,1,0,1,0,1,1,161.0,0
+555,Classroom Champions,33226849970.0,Grey collar,Unspecified,Education,Unspecified,Eligibility File,1,0,1,0,1,1,35.0,0
+562,Urban Academy,31754606460.0,Unspecified,Unspecified,Education,Unspecified,Invite Code,1,0,1,0,1,0,73.0,0
+564,McMichael Canadian Art Collection,3955815361.0,Grey collar,Unspecified,Public Services,Unspecified,Eligibility File,1,0,1,0,1,0,31.0,0
+575,Andlauer Healthcare Group,34534834966.0,Grey collar,Unspecified,Healthcare,Unspecified,Eligibility File,1,0,1,0,1,1,151.0,0
+576,St. Margaret's,31257052970.0,Unspecified,Unspecified,Education,Unspecified,Eligibility File,1,0,1,0,1,1,127.0,0
+579,Beverage Container Management Board,31185022070.0,Unspecified,Unspecified,Public Administration,Unspecified,Eligibility File,1,0,1,0,1,1,24.0,0
+581,"McMan Youth, Family and Community Services Associated",16721360508.0,Unspecified,Unspecified,Unions/Associations,Unspecified,Invite Code,1,0,1,0,1,0,198.0,0
+582,Finning International Inc. ,3115136470.0,Unspecified,Unspecified,Construction,Unspecified,Eligibility File,1,0,1,0,1,0,41.0,0
+583,Town of Canmore,2071323211.0,Unspecified,Unspecified,Public Administration,Unspecified,Invite Code,1,0,1,0,1,1,353.0,0
+586,Passion Group,12500631615.0,Unspecified,Unspecified,Hospitality and Tourism,Unspecified,Eligibility File,1,1,0,0,0,0,14.0,0
+588,Davidson & Company,8996636331.0,Unspecified,Unspecified,Hospitality and Tourism,Unspecified,Invite Code,1,0,1,0,1,1,188.0,0
+589,Calgary Construction Association,16721291675.0,Unspecified,Unspecified,Construction,Unspecified,Invite Code,1,1,1,0,0,0,180.0,0
+591,St George's School,49504266664.0,Unspecified,Unspecified,Education,Unspecified,Eligibility File,1,0,1,0,1,0,221.0,0
+592,Calgary Heritage Housing,16084092736.0,Unspecified,Unspecified,Real Estate,Unspecified,Eligibility File,1,0,1,0,1,1,28.0,0
+595,Colas Canada,42179463322.0,Blue collar,Private,Construction,Road Construction,Eligibility File,1,0,1,0,1,0,404.0,0
+597,Werklund Centre,45882514298.0,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,1.0,0
+598,Brown Bagging for Calgary's Kids,16721340520.0,Unspecified,Unspecified,Services,Unspecified,Invite Code,1,0,1,0,1,1,29.0,0
+600,Sterling Capital Brokers Main Company,6003698605.0,White collar,Private,Professional Services,Financial Services,Eligibility File,1,0,0,0,0,0,190.0,0
+601,Les Francophones,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,1,1,0,,1
+604,Harvard Developments Inc.,33049326357.0,White collar,Private,Real Estate,Property Development,Invite Code,1,0,1,0,1,0,169.0,0
+607,Parkland Bingo Association,41128121414.0,Unspecified,Unspecified,Unions/Associations,Unspecified,Eligibility File,1,0,1,0,1,0,13.0,0
+608,Municipality of East Hants,7668151918.0,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,1.0,0
+611,Associated Environmental Consultants Inc.,5755651091.0,Unspecified,Unspecified,Construction,Unspecified,Eligibility File,1,0,1,0,0,0,88.0,0
+614,Benson Concussion Institute,40689928200.0,Unspecified,Unspecified,Healthcare,Unspecified,Eligibility File,1,0,0,0,0,0,12.0,0
+616,Georgia Main Food Group,6715567724.0,Unspecified,Unspecified,Manufacturing,Unspecified,Eligibility File,1,0,1,0,1,1,62.0,0
+618,Saskatchewan Association of Rural Municipalities - SARM,23022919196.0,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,7.0,0
+619,Fiona Workplace Foundations Trial,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,1,1,5.0,1
+622,Horse Racing Alberta,29288316344.0,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,1,106.0,0
+623,The Hearing Loss Clinic,41936082832.0,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,0,1,31.0,0
+629,Ottawa-Carleton Lifeskills Inc.,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,1,66.0,0
+632,Hope Church,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,1,0,10.0,0
+633,RadiCare Ventures,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,0,0,13.0,0
+635,Mountain Rose,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,0,0,1.0,0
+609,Headversity 3.0 Customer Beta,,Unspecified,Unspecified,Unspecified,Unspecified,Invite Code,1,0,1,0,1,1,16.0,0
+634,Dahl Valve Limited,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,0,0,0,0,1.0,0
+293,inactive - MacEwan University,34115325558.0,Grey collar,Public,Education,Post-Secondary,Invite Code,1,1,0,0,0,0,1498.0,0
+426,inactive - Gowling WLG,6604783633.0,White collar,Private,Professional Services,Legal Services,Invite Code,1,0,0,0,0,0,,0
+248,inactive - Saskatchewan Blue Cross,7731564696.0,White collar,Not-for-profit,Professional Services,Financial Services,Invite Code,1,1,0,0,0,0,246.0,0
+636,Kemexon,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,1,,0
+289,NAIT (consolidated),32862433956.0,Grey collar,Public,Education,Post-Secondary,Eligibility File,1,0,1,0,0,1,2301.0,0
+626,Southeast Alberta Chamber of Commerce,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,1,1.0,0
+638,SB LLP,,Unspecified,Unspecified,Unspecified,Unspecified,Eligibility File,1,0,1,0,1,0,1.0,0
